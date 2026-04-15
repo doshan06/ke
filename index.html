@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课程表</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            table-layout: fixed;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            text-align: center;
+            vertical-align: top;
+            width: 12.5%;
+        }
+        th {
+            background-color: #4a90e2;
+            color: white;
+            padding: 10px;
+        }
+        .time-col {
+            background-color: #f5f5f5;
+            padding: 10px;
+        }
+        .course {
+            padding: 8px;
+            margin: 2px;
+            border-radius: 4px;
+            color: white;
+            font-size: 12px;
+            min-height: 60px;
+        }
+        .green { background-color: #5dd39e; }
+        .pink { background-color: #ff9eb5; }
+        .red { background-color: #ff6b6b; }
+        .orange { background-color: #ffb366; }
+        .blue { background-color: #6bb6ff; }
+    </style>
+<base target="_blank">
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>04<br>月</th>
+                <th>周一<br>13</th>
+                <th>周二<br>14</th>
+                <th>周三<br>15</th>
+                <th>周四<br>16</th>
+                <th>周五<br>17</th>
+                <th>周六<br>18</th>
+                <th>周日<br>19</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="time-col">
+                    <div>一大节</div>
+                    <div>01,02</div>
+                </td>
+                <td></td>
+                <td>
+                    <div class="course green">数据结构与算法基础*-罗勇胜@3-A-705</div>
+                </td>
+                <td>
+                    <div class="course pink">Web前端开发技术-梅雨竹@3-A-705</div>
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td class="time-col">
+                    <div>二大节</div>
+                    <div>03,04</div>
+                </td>
+                <td></td>
+                <td>
+                    <div class="course red">数据结构与算法基础*-罗勇胜@3-A-705</div>
+                </td>
+                <td>
+                    <div class="course orange">Web前端开发技术-梅雨竹@3-A-705</div>
+                </td>
+                <td></td>
+                <td>
+                    <div class="course orange">大学国文-苏妙云@5-9-301</div>
+                </td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td class="time-col">
+                    <div>三大节</div>
+                    <div>05,06</div>
+                </td>
+                <td></td>
+                <td>
+                    <div class="course red">C#程序设计与应用(B)-李俊@信息中心607</div>
+                </td>
+                <td></td>
+                <td>
+                    <div class="course blue">体育*-姚鸿彬@操场</div>
+                </td>
+                <td>
+                    <div class="course pink">数据库应用*-林志坚@信息中心605</div>
+                </td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td class="time-col">
+                    <div>四大节</div>
+                    <div>07,08</div>
+                </td>
+                <td></td>
+                <td>
+                    <div class="course green">C#程序设计与应用(B)-李俊@信息中心607</div>
+                </td>
+                <td></td>
+                <td></td>
+                <td>
+                    <div class="course orange">数据库应用*-林志坚@信息中心605</div>
+                </td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td class="time-col">
+                    <div>五大节</div>
+                    <div>09,10</div>
+                </td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
